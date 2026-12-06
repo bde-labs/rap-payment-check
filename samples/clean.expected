@@ -1,0 +1,8 @@
+samples/clean.json payment info: AGI 30,000.00 is in the 2% band: base 600.00, 50.00 a month = 50.00 due
+samples/clean.json qualifying-count info: qualifying payments: 0 before, 3 after (360 cancels the balance)
+samples/clean.json schedule: month due paid interest to_interest to_fees to_principal waived match ending_principal unpaid_interest count
+samples/clean.json schedule: 1 50.00 50.00 291.67 50.00 0.00 0.00 241.67 50.00 49950.00 0.00 1
+samples/clean.json schedule: 2 50.00 50.00 291.38 50.00 0.00 0.00 241.38 50.00 49900.00 0.00 2
+samples/clean.json schedule: 3 50.00 50.00 291.08 50.00 0.00 0.00 241.08 50.00 49850.00 0.00 3
+rounding: cents, half up (the statute and the rule text set no rounding rule)
+not checked: real servicer rules, daily interest, capitalization events, FFEL or excepted loans, spouse loan debt, standard-plan comparisons, tax effects

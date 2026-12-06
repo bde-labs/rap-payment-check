@@ -1,0 +1,10 @@
+samples/cancel.json payment info: AGI 30,000.00 is in the 2% band: base 600.00, 50.00 a month = 50.00 due
+samples/cancel.json month 2 cancel error: this is qualifying payment 360, so the remaining balance is cancelled and principal is 0.00; statement says 49,900.00
+samples/cancel.json month 2 cancelled info: qualifying payment 360: the remaining balance 49,900.00 is cancelled
+samples/cancel.json ignored-months warning: month 3 not checked: the loan was cancelled in month 2
+samples/cancel.json qualifying-count info: qualifying payments: 358 before, 360 after (360 cancels the balance)
+samples/cancel.json schedule: month due paid interest to_interest to_fees to_principal waived match ending_principal unpaid_interest count
+samples/cancel.json schedule: 1 50.00 50.00 291.67 50.00 0.00 0.00 241.67 50.00 49950.00 0.00 359
+samples/cancel.json schedule: 2 50.00 50.00 291.38 50.00 0.00 0.00 241.38 50.00 0.00 0.00 360
+rounding: cents, half up (the statute and the rule text set no rounding rule)
+not checked: real servicer rules, daily interest, capitalization events, FFEL or excepted loans, spouse loan debt, standard-plan comparisons, tax effects

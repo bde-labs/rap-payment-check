@@ -1,0 +1,12 @@
+{
+  "agi": "60000",
+  "dependents": 2,
+  "filing": "single",
+  "principal": "200.00",
+  "apr": "0",
+  "unpaid_fees": "0",
+  "months": [
+    {"paid": "150.00", "stated": {"payment_due": "150.00", "ending_principal": "50.00"}},
+    {"paid": "50.00", "stated": {"payment_due": "50.00", "ending_principal": "0.00"}}
+  ]
+}

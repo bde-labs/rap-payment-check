@@ -1,0 +1,7 @@
+samples/band-cliff.json payment info: AGI 20,000.01 is in the 2% band: base 400.00, 33.33 a month = 33.33 due
+samples/band-cliff.json month 1 payment-due error: AGI 20,000.01 is in the 2% band: base 400.00, 33.33 a month = 33.33 due; statement says 16.67
+samples/band-cliff.json qualifying-count info: qualifying payments: 0 before, 1 after (360 cancels the balance)
+samples/band-cliff.json schedule: month due paid interest to_interest to_fees to_principal waived match ending_principal unpaid_interest count
+samples/band-cliff.json schedule: 1 33.33 33.33 50.00 33.33 0.00 0.00 16.67 33.33 11966.67 0.00 1
+rounding: cents, half up (the statute and the rule text set no rounding rule)
+not checked: real servicer rules, daily interest, capitalization events, FFEL or excepted loans, spouse loan debt, standard-plan comparisons, tax effects

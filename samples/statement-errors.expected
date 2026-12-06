@@ -1,0 +1,11 @@
+samples/statement-errors.json payment info: AGI 10,000.00 is in the flat $120 band: base 120.00, 10.00 a month, minus 50.00 for 1 dependent, raised to the 10.00 floor = 10.00 due
+samples/statement-errors.json month 1 match-credit error: the payment took 15.00 off principal, so the match is min(50.00, 75.00) - 15.00 = 35.00; statement says 0.00
+samples/statement-errors.json month 1 ending-principal error: ending principal is 19,950.00; statement says 19,985.00
+samples/statement-errors.json month 2 interest-waived error: an on-time payment of the amount due leaves 49.85 of this month's interest uncovered, and it is not charged; statement says 0.00
+samples/statement-errors.json month 2 interest-charged error: ending principal is 19,940.00; statement says 20,000.00, 60.00 higher; the 49.85 of waived interest must not be charged
+samples/statement-errors.json qualifying-count info: qualifying payments: 0 before, 2 after (360 cancels the balance)
+samples/statement-errors.json schedule: month due paid interest to_interest to_fees to_principal waived match ending_principal unpaid_interest count
+samples/statement-errors.json schedule: 1 10.00 75.00 60.00 60.00 0.00 15.00 0.00 35.00 19950.00 0.00 1
+samples/statement-errors.json schedule: 2 10.00 10.00 59.85 10.00 0.00 0.00 49.85 10.00 19940.00 0.00 2
+rounding: cents, half up (the statute and the rule text set no rounding rule)
+not checked: real servicer rules, daily interest, capitalization events, FFEL or excepted loans, spouse loan debt, standard-plan comparisons, tax effects

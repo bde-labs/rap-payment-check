@@ -1,0 +1,10 @@
+{
+  "agi": "20000.01",
+  "dependents": 0,
+  "filing": "separate",
+  "principal": "12000.00",
+  "apr": "0.05",
+  "months": [
+    {"paid": "33.33", "stated": {"payment_due": "16.67", "interest_waived": "16.67"}}
+  ]
+}
