@@ -1,0 +1,12 @@
+samples/advance-late.json payment info: AGI 30,000.00 is in the 2% band: base 600.00, 50.00 a month = 50.00 due
+samples/advance-late.json month 1 match-skipped warning: no match when a payment moves the due date forward
+samples/advance-late.json month 1 interest-advance warning: the rule text does not settle whether interest is waived in a month that moves the due date forward; uncovered interest stays owed here and the waived figure is not checked
+samples/advance-late.json month 2 late info: paid late: no interest waiver, no match and not a qualifying payment; late months are not modelled further
+samples/advance-late.json month 3 short info: paid 40.00 is less than the 50.00 due: no interest waiver, no match and not a qualifying payment
+samples/advance-late.json qualifying-count info: qualifying payments: 0 before, 1 after (360 cancels the balance)
+samples/advance-late.json schedule: month due paid interest to_interest to_fees to_principal waived match ending_principal unpaid_interest count
+samples/advance-late.json schedule: 1 50.00 300.00 291.67 291.67 0.00 8.33 0.00 0.00 49991.67 0.00 1
+samples/advance-late.json schedule: 2 50.00 50.00 291.62 50.00 0.00 0.00 0.00 0.00 49991.67 241.62 1
+samples/advance-late.json schedule: 3 50.00 40.00 291.62 40.00 0.00 0.00 0.00 0.00 49991.67 493.24 1
+rounding: cents, half up (the statute and the rule text set no rounding rule)
+not checked: real servicer rules, daily interest, capitalization events, FFEL or excepted loans, spouse loan debt, standard-plan comparisons, tax effects

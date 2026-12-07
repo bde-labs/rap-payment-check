@@ -1,0 +1,12 @@
+{
+  "agi": "30000",
+  "dependents": 0,
+  "filing": "single",
+  "principal": "50000.00",
+  "apr": "0.07",
+  "months": [
+    {"paid": "300.00", "advance_due_date": true},
+    {"paid": "50.00", "on_time": false},
+    {"paid": "40.00"}
+  ]
+}

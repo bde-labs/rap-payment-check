@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rap-payment-check"
+version = "0.1.0"
+description = "Offline recompute of federal student loan RAP monthly payments that flags each made-up statement line that does not match."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["student-loans", "rap", "repayment-assistance-plan", "statement-audit", "decimal", "fintech", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+rap-payment-check = "rap_payment_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/rap-payment-check"
+Repository = "https://github.com/bde-labs/rap-payment-check"
+Issues = "https://github.com/bde-labs/rap-payment-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["rap_payment_check*"]

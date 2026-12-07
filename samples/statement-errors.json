@@ -1,0 +1,11 @@
+{
+  "agi": "10000",
+  "dependents": 1,
+  "filing": "joint",
+  "principal": "20000.00",
+  "apr": "0.036",
+  "months": [
+    {"paid": "75.00", "stated": {"interest_accrued": "60.00", "match_credit": "0.00", "ending_principal": "19985.00"}},
+    {"paid": "10.00", "stated": {"interest_waived": "0.00", "ending_principal": "20000.00"}}
+  ]
+}

@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# Runs the tests and the CLI on the committed samples. Offline, standard library only, writes no files.
+set -euo pipefail
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+
+python3 -B -m unittest discover -s tests -t . -q
+
+expect() {
+  local want_rc="$1" expected="$2"; shift 2
+  local out rc=0
+  out="$("$@")" || rc=$?
+  if [ "$rc" != "$want_rc" ]; then
+    echo "check: exit $rc, wanted $want_rc: $*" >&2; exit 1
+  fi
+  if [ "$out" != "$(cat "$expected")" ]; then
+    echo "check: output differs from $expected" >&2; exit 1
+  fi
+}
+
+expect 0 samples/clean.expected python3 -B -m rap_payment_check samples/clean.json
+expect 1 samples/band-cliff.expected python3 -B -m rap_payment_check samples/band-cliff.json
+expect 1 samples/statement-errors.expected python3 -B -m rap_payment_check samples/statement-errors.json
+expect 0 samples/advance-late.expected python3 -B -m rap_payment_check samples/advance-late.json
+expect 1 samples/cancel.expected python3 -B -m rap_payment_check samples/cancel.json
+expect 0 samples/final-payment.expected python3 -B -m rap_payment_check samples/final-payment.json
+
+for broken in samples/bad/not-json.json samples/bad/float.json samples/bad/missing-agi.json samples/bad/negative-dependents.json; do
+  rc=0
+  out="$(python3 -B -m rap_payment_check "$broken" 2>/dev/null)" || rc=$?
+  if [ "$rc" != 2 ] || [ -n "$out" ]; then
+    echo "check: $broken should exit 2 with no output (got $rc)" >&2; exit 1
+  fi
+done
+echo "check: ok"

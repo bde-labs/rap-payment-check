@@ -1,0 +1,13 @@
+{
+  "agi": "30000",
+  "dependents": 0,
+  "filing": "single",
+  "principal": "50000.00",
+  "apr": "0.07",
+  "qualifying_payments": 358,
+  "months": [
+    {"paid": "50.00"},
+    {"paid": "50.00", "stated": {"ending_principal": "49900.00"}},
+    {"paid": "50.00"}
+  ]
+}

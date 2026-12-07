@@ -1,0 +1,12 @@
+{
+  "agi": "30000",
+  "dependents": 0,
+  "filing": "single",
+  "principal": "50000.00",
+  "apr": "0.07",
+  "months": [
+    {"paid": "50.00", "stated": {"payment_due": "50.00", "interest_accrued": "291.67", "interest_waived": "241.67", "match_credit": "50.00", "ending_principal": "49950.00"}},
+    {"paid": "50.00", "stated": {"payment_due": "50.00", "interest_accrued": "291.38", "interest_waived": "241.38", "match_credit": "50.00", "ending_principal": "49900.00"}},
+    {"paid": "50.00", "stated": {"payment_due": "50.00", "interest_accrued": "291.08", "interest_waived": "241.08", "match_credit": "50.00", "ending_principal": "49850.00"}}
+  ]
+}

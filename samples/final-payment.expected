@@ -1,0 +1,7 @@
+samples/final-payment.json payment info: AGI 60,000.00 is in the 5% band: base 3,000.00, 250.00 a month, minus 100.00 for 2 dependents = 150.00 due
+samples/final-payment.json qualifying-count info: qualifying payments: 0 before, 2 after (360 cancels the balance)
+samples/final-payment.json schedule: month due paid interest to_interest to_fees to_principal waived match ending_principal unpaid_interest count
+samples/final-payment.json schedule: 1 150.00 150.00 0.00 0.00 0.00 150.00 0.00 0.00 50.00 0.00 1
+samples/final-payment.json schedule: 2 50.00 50.00 0.00 0.00 0.00 50.00 0.00 0.00 0.00 0.00 2
+rounding: cents, half up (the statute and the rule text set no rounding rule)
+not checked: real servicer rules, daily interest, capitalization events, FFEL or excepted loans, spouse loan debt, standard-plan comparisons, tax effects
